@@ -1,0 +1,4 @@
+option,customer_group,customers,revenue_today,pct_of_revenue,sizing_basis,sized_effect
+A,"Key accounts (£20,000 and more)",40,2436339,29.4,Revenue at stake if one in ten of these accounts left,243634
+B,"Mid-tier accounts (£1,000 to £4,999)",1353,2891581,34.9,"One more order a year from each account, at its own typical order value",648619
+C,One-order customers,1493,538728,6.5,"A second order from one in four, at their own first order value",136213

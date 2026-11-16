@@ -1,0 +1,610 @@
+view,row,row_order,measure,value
+02_monthly_revenue,Dec 2010,1,revenue,760258
+02_monthly_revenue,Dec 2010,1,orders,1692
+02_monthly_revenue,Dec 2010,1,active_customers,947
+02_monthly_revenue,Jan 2011,2,revenue,580389
+02_monthly_revenue,Jan 2011,2,orders,1206
+02_monthly_revenue,Jan 2011,2,active_customers,780
+02_monthly_revenue,Feb 2011,3,revenue,500494
+02_monthly_revenue,Feb 2011,3,orders,1169
+02_monthly_revenue,Feb 2011,3,active_customers,791
+02_monthly_revenue,Mar 2011,4,revenue,680457
+02_monthly_revenue,Mar 2011,4,orders,1651
+02_monthly_revenue,Mar 2011,4,active_customers,1017
+02_monthly_revenue,Apr 2011,5,revenue,482878
+02_monthly_revenue,Apr 2011,5,orders,1493
+02_monthly_revenue,Apr 2011,5,active_customers,896
+02_monthly_revenue,May 2011,6,revenue,732206
+02_monthly_revenue,May 2011,6,orders,1836
+02_monthly_revenue,May 2011,6,active_customers,1076
+02_monthly_revenue,Jun 2011,7,revenue,724991
+02_monthly_revenue,Jun 2011,7,orders,1675
+02_monthly_revenue,Jun 2011,7,active_customers,1049
+02_monthly_revenue,Jul 2011,8,revenue,677881
+02_monthly_revenue,Jul 2011,8,orders,1626
+02_monthly_revenue,Jul 2011,8,active_customers,982
+02_monthly_revenue,Aug 2011,9,revenue,702564
+02_monthly_revenue,Aug 2011,9,orders,1434
+02_monthly_revenue,Aug 2011,9,active_customers,977
+02_monthly_revenue,Sep 2011,10,revenue,1013424
+02_monthly_revenue,Sep 2011,10,orders,1973
+02_monthly_revenue,Sep 2011,10,active_customers,1295
+02_monthly_revenue,Oct 2011,11,revenue,1062674
+02_monthly_revenue,Oct 2011,11,orders,2240
+02_monthly_revenue,Oct 2011,11,active_customers,1422
+02_monthly_revenue,Nov 2011,12,revenue,1432732
+02_monthly_revenue,Nov 2011,12,orders,3001
+02_monthly_revenue,Nov 2011,12,active_customers,1706
+02_monthly_revenue,Dec 2011,13,revenue,441363
+02_monthly_revenue,Dec 2011,13,orders,866
+02_monthly_revenue,Dec 2011,13,active_customers,684
+03_revenue_concentration,1,1,customers,43
+03_revenue_concentration,1,1,revenue,2493359
+03_revenue_concentration,1,1,pct_of_revenue,30.1
+03_revenue_concentration,2,2,customers,86
+03_revenue_concentration,2,2,revenue,3067635
+03_revenue_concentration,2,2,pct_of_revenue,37.0
+03_revenue_concentration,5,3,customers,216
+03_revenue_concentration,5,3,revenue,4038670
+03_revenue_concentration,5,3,pct_of_revenue,48.7
+03_revenue_concentration,10,4,customers,432
+03_revenue_concentration,10,4,revenue,4977054
+03_revenue_concentration,10,4,pct_of_revenue,60.0
+03_revenue_concentration,20,5,customers,864
+03_revenue_concentration,20,5,revenue,6108170
+03_revenue_concentration,20,5,pct_of_revenue,73.7
+03_revenue_concentration,30,6,customers,1296
+03_revenue_concentration,30,6,revenue,6809450
+03_revenue_concentration,30,6,pct_of_revenue,82.1
+03_revenue_concentration,40,7,customers,1728
+03_revenue_concentration,40,7,revenue,7282522
+03_revenue_concentration,40,7,pct_of_revenue,87.8
+03_revenue_concentration,50,8,customers,2160
+03_revenue_concentration,50,8,revenue,7615403
+03_revenue_concentration,50,8,pct_of_revenue,91.9
+03_revenue_concentration,60,9,customers,2592
+03_revenue_concentration,60,9,revenue,7859817
+03_revenue_concentration,60,9,pct_of_revenue,94.8
+03_revenue_concentration,70,10,customers,3024
+03_revenue_concentration,70,10,revenue,8033108
+03_revenue_concentration,70,10,pct_of_revenue,96.9
+03_revenue_concentration,80,11,customers,3456
+03_revenue_concentration,80,11,revenue,8161341
+03_revenue_concentration,80,11,pct_of_revenue,98.4
+03_revenue_concentration,90,12,customers,3888
+03_revenue_concentration,90,12,revenue,8246067
+03_revenue_concentration,90,12,pct_of_revenue,99.5
+03_revenue_concentration,100,13,customers,4320
+03_revenue_concentration,100,13,revenue,8290824
+03_revenue_concentration,100,13,pct_of_revenue,100.0
+04_customer_tiers,Under £250,1,customers,885
+04_customer_tiers,Under £250,1,pct_of_customers,20.5
+04_customer_tiers,Under £250,1,revenue,134673
+04_customer_tiers,Under £250,1,pct_of_revenue,1.6
+04_customer_tiers,Under £250,1,avg_orders,1.2
+04_customer_tiers,Under £250,1,median_order_value,136
+04_customer_tiers,£250 to £999,2,customers,1820
+04_customer_tiers,£250 to £999,2,pct_of_customers,42.1
+04_customer_tiers,£250 to £999,2,revenue,981670
+04_customer_tiers,£250 to £999,2,pct_of_revenue,11.8
+04_customer_tiers,£250 to £999,2,avg_orders,2.2
+04_customer_tiers,£250 to £999,2,median_order_value,295
+04_customer_tiers,"£1,000 to £4,999",3,customers,1353
+04_customer_tiers,"£1,000 to £4,999",3,pct_of_customers,31.3
+04_customer_tiers,"£1,000 to £4,999",3,revenue,2891581
+04_customer_tiers,"£1,000 to £4,999",3,pct_of_revenue,34.9
+04_customer_tiers,"£1,000 to £4,999",3,avg_orders,5.8
+04_customer_tiers,"£1,000 to £4,999",3,median_order_value,354
+04_customer_tiers,"£5,000 to £19,999",4,customers,222
+04_customer_tiers,"£5,000 to £19,999",4,pct_of_customers,5.1
+04_customer_tiers,"£5,000 to £19,999",4,revenue,1846560
+04_customer_tiers,"£5,000 to £19,999",4,pct_of_revenue,22.3
+04_customer_tiers,"£5,000 to £19,999",4,avg_orders,16.4
+04_customer_tiers,"£5,000 to £19,999",4,median_order_value,465
+04_customer_tiers,"£20,000 and more",5,customers,40
+04_customer_tiers,"£20,000 and more",5,pct_of_customers,0.9
+04_customer_tiers,"£20,000 and more",5,revenue,2436339
+04_customer_tiers,"£20,000 and more",5,pct_of_revenue,29.4
+04_customer_tiers,"£20,000 and more",5,avg_orders,46.3
+04_customer_tiers,"£20,000 and more",5,median_order_value,757
+05_new_vs_returning,Dec 2010,1,revenue_first_month_customers,553167
+05_new_vs_returning,Dec 2010,1,revenue_returning_customers,0
+05_new_vs_returning,Dec 2010,1,first_month_customers,926
+05_new_vs_returning,Dec 2010,1,returning_customers,0
+05_new_vs_returning,Dec 2010,1,pct_revenue_returning,0.0
+05_new_vs_returning,Jan 2011,2,revenue_first_month_customers,203149
+05_new_vs_returning,Jan 2011,2,revenue_returning_customers,270468
+05_new_vs_returning,Jan 2011,2,first_month_customers,416
+05_new_vs_returning,Jan 2011,2,returning_customers,360
+05_new_vs_returning,Jan 2011,2,pct_revenue_returning,57.1
+05_new_vs_returning,Feb 2011,3,revenue_first_month_customers,149632
+05_new_vs_returning,Feb 2011,3,revenue_returning_customers,285030
+05_new_vs_returning,Feb 2011,3,first_month_customers,375
+05_new_vs_returning,Feb 2011,3,returning_customers,411
+05_new_vs_returning,Feb 2011,3,pct_revenue_returning,65.6
+05_new_vs_returning,Mar 2011,4,revenue_first_month_customers,187837
+05_new_vs_returning,Mar 2011,4,revenue_returning_customers,386719
+05_new_vs_returning,Mar 2011,4,first_month_customers,438
+05_new_vs_returning,Mar 2011,4,returning_customers,578
+05_new_vs_returning,Mar 2011,4,pct_revenue_returning,67.3
+05_new_vs_returning,Apr 2011,5,revenue_first_month_customers,118159
+05_new_vs_returning,Apr 2011,5,revenue_returning_customers,303691
+05_new_vs_returning,Apr 2011,5,first_month_customers,298
+05_new_vs_returning,Apr 2011,5,returning_customers,597
+05_new_vs_returning,Apr 2011,5,pct_revenue_returning,72.0
+05_new_vs_returning,May 2011,6,revenue_first_month_customers,115534
+05_new_vs_returning,May 2011,6,revenue_returning_customers,536123
+05_new_vs_returning,May 2011,6,first_month_customers,278
+05_new_vs_returning,May 2011,6,returning_customers,796
+05_new_vs_returning,May 2011,6,pct_revenue_returning,82.3
+05_new_vs_returning,Jun 2011,7,revenue_first_month_customers,129706
+05_new_vs_returning,Jun 2011,7,revenue_returning_customers,512081
+05_new_vs_returning,Jun 2011,7,first_month_customers,235
+05_new_vs_returning,Jun 2011,7,returning_customers,813
+05_new_vs_returning,Jun 2011,7,pct_revenue_returning,79.8
+05_new_vs_returning,Jul 2011,8,revenue_first_month_customers,71929
+05_new_vs_returning,Jul 2011,8,revenue_returning_customers,509411
+05_new_vs_returning,Jul 2011,8,first_month_customers,185
+05_new_vs_returning,Jul 2011,8,returning_customers,796
+05_new_vs_returning,Jul 2011,8,pct_revenue_returning,87.6
+05_new_vs_returning,Aug 2011,9,revenue_first_month_customers,76530
+05_new_vs_returning,Aug 2011,9,revenue_returning_customers,537365
+05_new_vs_returning,Aug 2011,9,first_month_customers,167
+05_new_vs_returning,Aug 2011,9,returning_customers,810
+05_new_vs_returning,Aug 2011,9,pct_revenue_returning,87.5
+05_new_vs_returning,Sep 2011,10,revenue_first_month_customers,150142
+05_new_vs_returning,Sep 2011,10,revenue_returning_customers,772817
+05_new_vs_returning,Sep 2011,10,first_month_customers,295
+05_new_vs_returning,Sep 2011,10,returning_customers,996
+05_new_vs_returning,Sep 2011,10,pct_revenue_returning,83.7
+05_new_vs_returning,Oct 2011,11,revenue_first_month_customers,153790
+05_new_vs_returning,Oct 2011,11,revenue_returning_customers,809713
+05_new_vs_returning,Oct 2011,11,first_month_customers,348
+05_new_vs_returning,Oct 2011,11,returning_customers,1067
+05_new_vs_returning,Oct 2011,11,pct_revenue_returning,84.0
+05_new_vs_returning,Nov 2011,12,revenue_first_month_customers,132743
+05_new_vs_returning,Nov 2011,12,revenue_returning_customers,985965
+05_new_vs_returning,Nov 2011,12,first_month_customers,319
+05_new_vs_returning,Nov 2011,12,returning_customers,1384
+05_new_vs_returning,Nov 2011,12,pct_revenue_returning,88.1
+05_new_vs_returning,Dec 2011,13,revenue_first_month_customers,26430
+05_new_vs_returning,Dec 2011,13,revenue_returning_customers,312692
+05_new_vs_returning,Dec 2011,13,first_month_customers,40
+05_new_vs_returning,Dec 2011,13,returning_customers,642
+05_new_vs_returning,Dec 2011,13,pct_revenue_returning,92.2
+06_cohort_retention,Dec 2010 | 1,1,cohort_size,926
+06_cohort_retention,Dec 2010 | 1,1,customers_ordering,333
+06_cohort_retention,Dec 2010 | 1,1,pct_ordering,36.0
+06_cohort_retention,Dec 2010 | 2,2,cohort_size,926
+06_cohort_retention,Dec 2010 | 2,2,customers_ordering,293
+06_cohort_retention,Dec 2010 | 2,2,pct_ordering,31.6
+06_cohort_retention,Dec 2010 | 3,3,cohort_size,926
+06_cohort_retention,Dec 2010 | 3,3,customers_ordering,353
+06_cohort_retention,Dec 2010 | 3,3,pct_ordering,38.1
+06_cohort_retention,Dec 2010 | 4,4,cohort_size,926
+06_cohort_retention,Dec 2010 | 4,4,customers_ordering,328
+06_cohort_retention,Dec 2010 | 4,4,pct_ordering,35.4
+06_cohort_retention,Dec 2010 | 5,5,cohort_size,926
+06_cohort_retention,Dec 2010 | 5,5,customers_ordering,365
+06_cohort_retention,Dec 2010 | 5,5,pct_ordering,39.4
+06_cohort_retention,Dec 2010 | 6,6,cohort_size,926
+06_cohort_retention,Dec 2010 | 6,6,customers_ordering,337
+06_cohort_retention,Dec 2010 | 6,6,pct_ordering,36.4
+06_cohort_retention,Dec 2010 | 7,7,cohort_size,926
+06_cohort_retention,Dec 2010 | 7,7,customers_ordering,317
+06_cohort_retention,Dec 2010 | 7,7,pct_ordering,34.2
+06_cohort_retention,Dec 2010 | 8,8,cohort_size,926
+06_cohort_retention,Dec 2010 | 8,8,customers_ordering,321
+06_cohort_retention,Dec 2010 | 8,8,pct_ordering,34.7
+06_cohort_retention,Dec 2010 | 9,9,cohort_size,926
+06_cohort_retention,Dec 2010 | 9,9,customers_ordering,363
+06_cohort_retention,Dec 2010 | 9,9,pct_ordering,39.2
+06_cohort_retention,Dec 2010 | 10,10,cohort_size,926
+06_cohort_retention,Dec 2010 | 10,10,customers_ordering,346
+06_cohort_retention,Dec 2010 | 10,10,pct_ordering,37.4
+06_cohort_retention,Dec 2010 | 11,11,cohort_size,926
+06_cohort_retention,Dec 2010 | 11,11,customers_ordering,464
+06_cohort_retention,Dec 2010 | 11,11,pct_ordering,50.1
+06_cohort_retention,Jan 2011 | 1,12,cohort_size,416
+06_cohort_retention,Jan 2011 | 1,12,customers_ordering,90
+06_cohort_retention,Jan 2011 | 1,12,pct_ordering,21.6
+06_cohort_retention,Jan 2011 | 2,13,cohort_size,416
+06_cohort_retention,Jan 2011 | 2,13,customers_ordering,112
+06_cohort_retention,Jan 2011 | 2,13,pct_ordering,26.9
+06_cohort_retention,Jan 2011 | 3,14,cohort_size,416
+06_cohort_retention,Jan 2011 | 3,14,customers_ordering,94
+06_cohort_retention,Jan 2011 | 3,14,pct_ordering,22.6
+06_cohort_retention,Jan 2011 | 4,15,cohort_size,416
+06_cohort_retention,Jan 2011 | 4,15,customers_ordering,135
+06_cohort_retention,Jan 2011 | 4,15,pct_ordering,32.5
+06_cohort_retention,Jan 2011 | 5,16,cohort_size,416
+06_cohort_retention,Jan 2011 | 5,16,customers_ordering,122
+06_cohort_retention,Jan 2011 | 5,16,pct_ordering,29.3
+06_cohort_retention,Jan 2011 | 6,17,cohort_size,416
+06_cohort_retention,Jan 2011 | 6,17,customers_ordering,104
+06_cohort_retention,Jan 2011 | 6,17,pct_ordering,25.0
+06_cohort_retention,Jan 2011 | 7,18,cohort_size,416
+06_cohort_retention,Jan 2011 | 7,18,customers_ordering,101
+06_cohort_retention,Jan 2011 | 7,18,pct_ordering,24.3
+06_cohort_retention,Jan 2011 | 8,19,cohort_size,416
+06_cohort_retention,Jan 2011 | 8,19,customers_ordering,126
+06_cohort_retention,Jan 2011 | 8,19,pct_ordering,30.3
+06_cohort_retention,Jan 2011 | 9,20,cohort_size,416
+06_cohort_retention,Jan 2011 | 9,20,customers_ordering,138
+06_cohort_retention,Jan 2011 | 9,20,pct_ordering,33.2
+06_cohort_retention,Jan 2011 | 10,21,cohort_size,416
+06_cohort_retention,Jan 2011 | 10,21,customers_ordering,152
+06_cohort_retention,Jan 2011 | 10,21,pct_ordering,36.5
+06_cohort_retention,Feb 2011 | 1,22,cohort_size,375
+06_cohort_retention,Feb 2011 | 1,22,customers_ordering,70
+06_cohort_retention,Feb 2011 | 1,22,pct_ordering,18.7
+06_cohort_retention,Feb 2011 | 2,23,cohort_size,375
+06_cohort_retention,Feb 2011 | 2,23,customers_ordering,68
+06_cohort_retention,Feb 2011 | 2,23,pct_ordering,18.1
+06_cohort_retention,Feb 2011 | 3,24,cohort_size,375
+06_cohort_retention,Feb 2011 | 3,24,customers_ordering,106
+06_cohort_retention,Feb 2011 | 3,24,pct_ordering,28.3
+06_cohort_retention,Feb 2011 | 4,25,cohort_size,375
+06_cohort_retention,Feb 2011 | 4,25,customers_ordering,97
+06_cohort_retention,Feb 2011 | 4,25,pct_ordering,25.9
+06_cohort_retention,Feb 2011 | 5,26,cohort_size,375
+06_cohort_retention,Feb 2011 | 5,26,customers_ordering,91
+06_cohort_retention,Feb 2011 | 5,26,pct_ordering,24.3
+06_cohort_retention,Feb 2011 | 6,27,cohort_size,375
+06_cohort_retention,Feb 2011 | 6,27,customers_ordering,94
+06_cohort_retention,Feb 2011 | 6,27,pct_ordering,25.1
+06_cohort_retention,Feb 2011 | 7,28,cohort_size,375
+06_cohort_retention,Feb 2011 | 7,28,customers_ordering,100
+06_cohort_retention,Feb 2011 | 7,28,pct_ordering,26.7
+06_cohort_retention,Feb 2011 | 8,29,cohort_size,375
+06_cohort_retention,Feb 2011 | 8,29,customers_ordering,91
+06_cohort_retention,Feb 2011 | 8,29,pct_ordering,24.3
+06_cohort_retention,Feb 2011 | 9,30,cohort_size,375
+06_cohort_retention,Feb 2011 | 9,30,customers_ordering,113
+06_cohort_retention,Feb 2011 | 9,30,pct_ordering,30.1
+06_cohort_retention,Mar 2011 | 1,31,cohort_size,438
+06_cohort_retention,Mar 2011 | 1,31,customers_ordering,65
+06_cohort_retention,Mar 2011 | 1,31,pct_ordering,14.8
+06_cohort_retention,Mar 2011 | 2,32,cohort_size,438
+06_cohort_retention,Mar 2011 | 2,32,customers_ordering,107
+06_cohort_retention,Mar 2011 | 2,32,pct_ordering,24.4
+06_cohort_retention,Mar 2011 | 3,33,cohort_size,438
+06_cohort_retention,Mar 2011 | 3,33,customers_ordering,85
+06_cohort_retention,Mar 2011 | 3,33,pct_ordering,19.4
+06_cohort_retention,Mar 2011 | 4,34,cohort_size,438
+06_cohort_retention,Mar 2011 | 4,34,customers_ordering,97
+06_cohort_retention,Mar 2011 | 4,34,pct_ordering,22.1
+06_cohort_retention,Mar 2011 | 5,35,cohort_size,438
+06_cohort_retention,Mar 2011 | 5,35,customers_ordering,73
+06_cohort_retention,Mar 2011 | 5,35,pct_ordering,16.7
+06_cohort_retention,Mar 2011 | 6,36,cohort_size,438
+06_cohort_retention,Mar 2011 | 6,36,customers_ordering,112
+06_cohort_retention,Mar 2011 | 6,36,pct_ordering,25.6
+06_cohort_retention,Mar 2011 | 7,37,cohort_size,438
+06_cohort_retention,Mar 2011 | 7,37,customers_ordering,99
+06_cohort_retention,Mar 2011 | 7,37,pct_ordering,22.6
+06_cohort_retention,Mar 2011 | 8,38,cohort_size,438
+06_cohort_retention,Mar 2011 | 8,38,customers_ordering,119
+06_cohort_retention,Mar 2011 | 8,38,pct_ordering,27.2
+06_cohort_retention,Apr 2011 | 1,39,cohort_size,298
+06_cohort_retention,Apr 2011 | 1,39,customers_ordering,63
+06_cohort_retention,Apr 2011 | 1,39,pct_ordering,21.1
+06_cohort_retention,Apr 2011 | 2,40,cohort_size,298
+06_cohort_retention,Apr 2011 | 2,40,customers_ordering,62
+06_cohort_retention,Apr 2011 | 2,40,pct_ordering,20.8
+06_cohort_retention,Apr 2011 | 3,41,cohort_size,298
+06_cohort_retention,Apr 2011 | 3,41,customers_ordering,62
+06_cohort_retention,Apr 2011 | 3,41,pct_ordering,20.8
+06_cohort_retention,Apr 2011 | 4,42,cohort_size,298
+06_cohort_retention,Apr 2011 | 4,42,customers_ordering,59
+06_cohort_retention,Apr 2011 | 4,42,pct_ordering,19.8
+06_cohort_retention,Apr 2011 | 5,43,cohort_size,298
+06_cohort_retention,Apr 2011 | 5,43,customers_ordering,68
+06_cohort_retention,Apr 2011 | 5,43,pct_ordering,22.8
+06_cohort_retention,Apr 2011 | 6,44,cohort_size,298
+06_cohort_retention,Apr 2011 | 6,44,customers_ordering,65
+06_cohort_retention,Apr 2011 | 6,44,pct_ordering,21.8
+06_cohort_retention,Apr 2011 | 7,45,cohort_size,298
+06_cohort_retention,Apr 2011 | 7,45,customers_ordering,78
+06_cohort_retention,Apr 2011 | 7,45,pct_ordering,26.2
+06_cohort_retention,May 2011 | 1,46,cohort_size,278
+06_cohort_retention,May 2011 | 1,46,customers_ordering,53
+06_cohort_retention,May 2011 | 1,46,pct_ordering,19.1
+06_cohort_retention,May 2011 | 2,47,cohort_size,278
+06_cohort_retention,May 2011 | 2,47,customers_ordering,48
+06_cohort_retention,May 2011 | 2,47,pct_ordering,17.3
+06_cohort_retention,May 2011 | 3,48,cohort_size,278
+06_cohort_retention,May 2011 | 3,48,customers_ordering,47
+06_cohort_retention,May 2011 | 3,48,pct_ordering,16.9
+06_cohort_retention,May 2011 | 4,49,cohort_size,278
+06_cohort_retention,May 2011 | 4,49,customers_ordering,58
+06_cohort_retention,May 2011 | 4,49,pct_ordering,20.9
+06_cohort_retention,May 2011 | 5,50,cohort_size,278
+06_cohort_retention,May 2011 | 5,50,customers_ordering,66
+06_cohort_retention,May 2011 | 5,50,pct_ordering,23.7
+06_cohort_retention,May 2011 | 6,51,cohort_size,278
+06_cohort_retention,May 2011 | 6,51,customers_ordering,73
+06_cohort_retention,May 2011 | 6,51,pct_ordering,26.3
+06_cohort_retention,Jun 2011 | 1,52,cohort_size,235
+06_cohort_retention,Jun 2011 | 1,52,customers_ordering,41
+06_cohort_retention,Jun 2011 | 1,52,pct_ordering,17.4
+06_cohort_retention,Jun 2011 | 2,53,cohort_size,235
+06_cohort_retention,Jun 2011 | 2,53,customers_ordering,38
+06_cohort_retention,Jun 2011 | 2,53,pct_ordering,16.2
+06_cohort_retention,Jun 2011 | 3,54,cohort_size,235
+06_cohort_retention,Jun 2011 | 3,54,customers_ordering,63
+06_cohort_retention,Jun 2011 | 3,54,pct_ordering,26.8
+06_cohort_retention,Jun 2011 | 4,55,cohort_size,235
+06_cohort_retention,Jun 2011 | 4,55,customers_ordering,54
+06_cohort_retention,Jun 2011 | 4,55,pct_ordering,23.0
+06_cohort_retention,Jun 2011 | 5,56,cohort_size,235
+06_cohort_retention,Jun 2011 | 5,56,customers_ordering,77
+06_cohort_retention,Jun 2011 | 5,56,pct_ordering,32.8
+06_cohort_retention,Jul 2011 | 1,57,cohort_size,185
+06_cohort_retention,Jul 2011 | 1,57,customers_ordering,33
+06_cohort_retention,Jul 2011 | 1,57,pct_ordering,17.8
+06_cohort_retention,Jul 2011 | 2,58,cohort_size,185
+06_cohort_retention,Jul 2011 | 2,58,customers_ordering,38
+06_cohort_retention,Jul 2011 | 2,58,pct_ordering,20.5
+06_cohort_retention,Jul 2011 | 3,59,cohort_size,185
+06_cohort_retention,Jul 2011 | 3,59,customers_ordering,41
+06_cohort_retention,Jul 2011 | 3,59,pct_ordering,22.2
+06_cohort_retention,Jul 2011 | 4,60,cohort_size,185
+06_cohort_retention,Jul 2011 | 4,60,customers_ordering,51
+06_cohort_retention,Jul 2011 | 4,60,pct_ordering,27.6
+06_cohort_retention,Aug 2011 | 1,61,cohort_size,167
+06_cohort_retention,Aug 2011 | 1,61,customers_ordering,33
+06_cohort_retention,Aug 2011 | 1,61,pct_ordering,19.8
+06_cohort_retention,Aug 2011 | 2,62,cohort_size,167
+06_cohort_retention,Aug 2011 | 2,62,customers_ordering,41
+06_cohort_retention,Aug 2011 | 2,62,pct_ordering,24.6
+06_cohort_retention,Aug 2011 | 3,63,cohort_size,167
+06_cohort_retention,Aug 2011 | 3,63,customers_ordering,39
+06_cohort_retention,Aug 2011 | 3,63,pct_ordering,23.4
+06_cohort_retention,Sep 2011 | 1,64,cohort_size,295
+06_cohort_retention,Sep 2011 | 1,64,customers_ordering,69
+06_cohort_retention,Sep 2011 | 1,64,pct_ordering,23.4
+06_cohort_retention,Sep 2011 | 2,65,cohort_size,295
+06_cohort_retention,Sep 2011 | 2,65,customers_ordering,90
+06_cohort_retention,Sep 2011 | 2,65,pct_ordering,30.5
+06_cohort_retention,Oct 2011 | 1,66,cohort_size,348
+06_cohort_retention,Oct 2011 | 1,66,customers_ordering,84
+06_cohort_retention,Oct 2011 | 1,66,pct_ordering,24.1
+07_countries,United Kingdom,1,countries,1
+07_countries,United Kingdom,1,customers,3905
+07_countries,United Kingdom,1,revenue,6826828
+07_countries,United Kingdom,1,pct_of_revenue,82.3
+07_countries,United Kingdom,1,revenue_per_customer,1748.0
+07_countries,United Kingdom,1,orders_per_customer,4.2
+07_countries,United Kingdom,1,pct_from_largest_account,3.8
+07_countries,Netherlands,2,countries,1
+07_countries,Netherlands,2,customers,9
+07_countries,Netherlands,2,revenue,283480
+07_countries,Netherlands,2,pct_of_revenue,3.4
+07_countries,Netherlands,2,revenue_per_customer,31498.0
+07_countries,Netherlands,2,orders_per_customer,10.4
+07_countries,Netherlands,2,pct_from_largest_account,98.3
+07_countries,Ireland,3,countries,1
+07_countries,Ireland,3,customers,3
+07_countries,Ireland,3,revenue,247016
+07_countries,Ireland,3,pct_of_revenue,3.0
+07_countries,Ireland,3,revenue_per_customer,82339.0
+07_countries,Ireland,3,orders_per_customer,85.3
+07_countries,Ireland,3,pct_from_largest_account,52.2
+07_countries,Germany,4,countries,1
+07_countries,Germany,4,customers,94
+07_countries,Germany,4,revenue,200816
+07_countries,Germany,4,pct_of_revenue,2.4
+07_countries,Germany,4,revenue_per_customer,2136.0
+07_countries,Germany,4,orders_per_customer,4.7
+07_countries,Germany,4,pct_from_largest_account,8.1
+07_countries,France,5,countries,1
+07_countries,France,5,customers,87
+07_countries,France,5,revenue,181472
+07_countries,France,5,pct_of_revenue,2.2
+07_countries,France,5,revenue_per_customer,2086.0
+07_countries,France,5,orders_per_customer,4.4
+07_countries,France,5,pct_from_largest_account,10.3
+07_countries,Australia,6,countries,1
+07_countries,Australia,6,customers,9
+07_countries,Australia,6,revenue,138155
+07_countries,Australia,6,pct_of_revenue,1.7
+07_countries,Australia,6,revenue_per_customer,15351.0
+07_countries,Australia,6,orders_per_customer,6.6
+07_countries,Australia,6,pct_from_largest_account,89.5
+07_countries,Spain,7,countries,1
+07_countries,Spain,7,customers,28
+07_countries,Spain,7,revenue,53097
+07_countries,Spain,7,pct_of_revenue,0.6
+07_countries,Spain,7,revenue_per_customer,1896.0
+07_countries,Spain,7,orders_per_customer,3.1
+07_countries,Spain,7,pct_from_largest_account,22.6
+07_countries,Switzerland,8,countries,1
+07_countries,Switzerland,8,customers,20
+07_countries,Switzerland,8,revenue,51758
+07_countries,Switzerland,8,pct_of_revenue,0.6
+07_countries,Switzerland,8,revenue_per_customer,2588.0
+07_countries,Switzerland,8,orders_per_customer,2.4
+07_countries,Switzerland,8,pct_from_largest_account,21.4
+07_countries,Belgium,9,countries,1
+07_countries,Belgium,9,customers,24
+07_countries,Belgium,9,revenue,36877
+07_countries,Belgium,9,pct_of_revenue,0.4
+07_countries,Belgium,9,revenue_per_customer,1537.0
+07_countries,Belgium,9,orders_per_customer,4.1
+07_countries,Belgium,9,pct_from_largest_account,12.7
+07_countries,Japan,10,countries,1
+07_countries,Japan,10,customers,8
+07_countries,Japan,10,revenue,35420
+07_countries,Japan,10,pct_of_revenue,0.4
+07_countries,Japan,10,revenue_per_customer,4427.0
+07_countries,Japan,10,orders_per_customer,2.4
+07_countries,Japan,10,pct_from_largest_account,59.4
+07_countries,Sweden,11,countries,1
+07_countries,Sweden,11,customers,8
+07_countries,Sweden,11,revenue,35177
+07_countries,Sweden,11,pct_of_revenue,0.4
+07_countries,Sweden,11,revenue_per_customer,4397.0
+07_countries,Sweden,11,orders_per_customer,4.3
+07_countries,Sweden,11,pct_from_largest_account,85.8
+07_countries,Norway,12,countries,1
+07_countries,Norway,12,customers,10
+07_countries,Norway,12,revenue,32293
+07_countries,Norway,12,pct_of_revenue,0.4
+07_countries,Norway,12,revenue_per_customer,3229.0
+07_countries,Norway,12,orders_per_customer,3.2
+07_countries,Norway,12,pct_from_largest_account,41.4
+07_countries,Other countries (1 or 2 accounts each),13,countries,13
+07_countries,Other countries (1 or 2 accounts each),13,customers,17
+07_countries,Other countries (1 or 2 accounts each),13,revenue,27009
+07_countries,Other countries (1 or 2 accounts each),13,pct_of_revenue,0.3
+07_countries,Other countries (1 or 2 accounts each),13,revenue_per_customer,1589.0
+07_countries,Other countries (1 or 2 accounts each),13,orders_per_customer,2.1
+07_countries,Portugal,14,countries,1
+07_countries,Portugal,14,customers,19
+07_countries,Portugal,14,revenue,26564
+07_countries,Portugal,14,pct_of_revenue,0.3
+07_countries,Portugal,14,revenue_per_customer,1398.0
+07_countries,Portugal,14,orders_per_customer,2.6
+07_countries,Portugal,14,pct_from_largest_account,24.3
+07_countries,Channel Islands,15,countries,1
+07_countries,Channel Islands,15,customers,9
+07_countries,Channel Islands,15,revenue,19936
+07_countries,Channel Islands,15,pct_of_revenue,0.2
+07_countries,Channel Islands,15,revenue_per_customer,2215.0
+07_countries,Channel Islands,15,orders_per_customer,2.8
+07_countries,Channel Islands,15,pct_from_largest_account,40.7
+07_countries,Finland,16,countries,1
+07_countries,Finland,16,customers,12
+07_countries,Finland,16,revenue,18304
+07_countries,Finland,16,pct_of_revenue,0.2
+07_countries,Finland,16,revenue_per_customer,1525.0
+07_countries,Finland,16,orders_per_customer,3.3
+07_countries,Finland,16,pct_from_largest_account,34.8
+07_countries,Denmark,17,countries,1
+07_countries,Denmark,17,customers,8
+07_countries,Denmark,17,revenue,17695
+07_countries,Denmark,17,pct_of_revenue,0.2
+07_countries,Denmark,17,revenue_per_customer,2212.0
+07_countries,Denmark,17,orders_per_customer,2.3
+07_countries,Denmark,17,pct_from_largest_account,44.2
+07_countries,Italy,18,countries,1
+07_countries,Italy,18,customers,14
+07_countries,Italy,18,revenue,15276
+07_countries,Italy,18,pct_of_revenue,0.2
+07_countries,Italy,18,revenue_per_customer,1091.0
+07_countries,Italy,18,orders_per_customer,2.5
+07_countries,Italy,18,pct_from_largest_account,21.0
+07_countries,Cyprus,19,countries,1
+07_countries,Cyprus,19,customers,6
+07_countries,Cyprus,19,revenue,11208
+07_countries,Cyprus,19,pct_of_revenue,0.1
+07_countries,Cyprus,19,revenue_per_customer,1868.0
+07_countries,Cyprus,19,orders_per_customer,2.0
+07_countries,Cyprus,19,pct_from_largest_account,55.7
+07_countries,Austria,20,countries,1
+07_countries,Austria,20,customers,9
+07_countries,Austria,20,revenue,8159
+07_countries,Austria,20,pct_of_revenue,0.1
+07_countries,Austria,20,revenue_per_customer,907.0
+07_countries,Austria,20,orders_per_customer,1.7
+07_countries,Austria,20,pct_from_largest_account,28.2
+07_countries,Israel,21,countries,1
+07_countries,Israel,21,customers,3
+07_countries,Israel,21,revenue,7222
+07_countries,Israel,21,pct_of_revenue,0.1
+07_countries,Israel,21,revenue_per_customer,2407.0
+07_countries,Israel,21,orders_per_customer,1.7
+07_countries,Israel,21,pct_from_largest_account,67.5
+07_countries,Poland,22,countries,1
+07_countries,Poland,22,customers,6
+07_countries,Poland,22,revenue,6853
+07_countries,Poland,22,pct_of_revenue,0.1
+07_countries,Poland,22,revenue_per_customer,1142.0
+07_countries,Poland,22,orders_per_customer,3.2
+07_countries,Poland,22,pct_from_largest_account,56.5
+07_countries,Greece,23,countries,1
+07_countries,Greece,23,customers,4
+07_countries,Greece,23,revenue,4426
+07_countries,Greece,23,pct_of_revenue,0.1
+07_countries,Greece,23,revenue_per_customer,1106.0
+07_countries,Greece,23,orders_per_customer,1.3
+07_countries,Greece,23,pct_from_largest_account,60.1
+07_countries,Canada,24,countries,1
+07_countries,Canada,24,customers,4
+07_countries,Canada,24,revenue,3115
+07_countries,Canada,24,pct_of_revenue,0.0
+07_countries,Canada,24,revenue_per_customer,779.0
+07_countries,Canada,24,orders_per_customer,1.3
+07_countries,Canada,24,pct_from_largest_account,76.7
+07_countries,Unspecified,25,countries,1
+07_countries,Unspecified,25,customers,4
+07_countries,Unspecified,25,revenue,2667
+07_countries,Unspecified,25,pct_of_revenue,0.0
+07_countries,Unspecified,25,revenue_per_customer,667.0
+07_countries,Unspecified,25,orders_per_customer,2.0
+07_countries,Unspecified,25,pct_from_largest_account,38.9
+08_order_frequency,1 order,1,customers,1493
+08_order_frequency,1 order,1,pct_of_customers,34.6
+08_order_frequency,1 order,1,revenue,538728
+08_order_frequency,1 order,1,pct_of_revenue,6.5
+08_order_frequency,2 to 3 orders,2,customers,1331
+08_order_frequency,2 to 3 orders,2,pct_of_customers,30.8
+08_order_frequency,2 to 3 orders,2,revenue,1138443
+08_order_frequency,2 to 3 orders,2,pct_of_revenue,13.7
+08_order_frequency,4 to 9 orders,3,customers,1110
+08_order_frequency,4 to 9 orders,3,pct_of_customers,25.7
+08_order_frequency,4 to 9 orders,3,revenue,2265105
+08_order_frequency,4 to 9 orders,3,pct_of_revenue,27.3
+08_order_frequency,10 to 24 orders,4,customers,315
+08_order_frequency,10 to 24 orders,4,pct_of_customers,7.3
+08_order_frequency,10 to 24 orders,4,revenue,1995142
+08_order_frequency,10 to 24 orders,4,pct_of_revenue,24.1
+08_order_frequency,25 orders and more,5,customers,71
+08_order_frequency,25 orders and more,5,pct_of_customers,1.6
+08_order_frequency,25 orders and more,5,revenue,2353405
+08_order_frequency,25 orders and more,5,pct_of_revenue,28.4
+09_breadth,Markets | United Kingdom,1,units,1
+09_breadth,Markets | United Kingdom,1,customers,3905
+09_breadth,Markets | United Kingdom,1,revenue,6826828
+09_breadth,Markets | United Kingdom,1,pct_of_revenue,82.4
+09_breadth,Markets | United Kingdom,1,pct_from_20k_accounts,25.5
+09_breadth,Markets | Export markets with 50+ customers,2,units,2
+09_breadth,Markets | Export markets with 50+ customers,2,customers,181
+09_breadth,Markets | Export markets with 50+ customers,2,revenue,382288
+09_breadth,Markets | Export markets with 50+ customers,2,pct_of_revenue,4.6
+09_breadth,Markets | Export markets with 50+ customers,2,pct_from_20k_accounts,0.0
+09_breadth,Markets | Export markets with 10 to 49 customers,3,units,7
+09_breadth,Markets | Export markets with 10 to 49 customers,3,customers,127
+09_breadth,Markets | Export markets with 10 to 49 customers,3,revenue,234169
+09_breadth,Markets | Export markets with 10 to 49 customers,3,pct_of_revenue,2.8
+09_breadth,Markets | Export markets with 10 to 49 customers,3,pct_from_20k_accounts,0.0
+09_breadth,Markets | Export markets with under 10 customers,4,units,26
+09_breadth,Markets | Export markets with under 10 customers,4,customers,103
+09_breadth,Markets | Export markets with under 10 customers,4,revenue,844871
+09_breadth,Markets | Export markets with under 10 customers,4,pct_of_revenue,10.2
+09_breadth,Markets | Export markets with under 10 customers,4,pct_from_20k_accounts,82.4
+09_breadth,Products | Top 10% of products,5,units,403
+09_breadth,Products | Top 10% of products,5,revenue,6047219
+09_breadth,Products | Top 10% of products,5,pct_of_revenue,61.8
+09_breadth,Products | Next 10% of products,6,units,404
+09_breadth,Products | Next 10% of products,6,revenue,1694288
+09_breadth,Products | Next 10% of products,6,pct_of_revenue,17.3
+09_breadth,Products | Next 30% of products,7,units,1211
+09_breadth,Products | Next 30% of products,7,revenue,1700749
+09_breadth,Products | Next 30% of products,7,pct_of_revenue,17.4
+09_breadth,Products | Bottom half of products,8,units,2019
+09_breadth,Products | Bottom half of products,8,revenue,350055
+09_breadth,Products | Bottom half of products,8,pct_of_revenue,3.6
+10_option_sizing,"A | Key accounts (£20,000 and more)",1,customers,40
+10_option_sizing,"A | Key accounts (£20,000 and more)",1,revenue_today,2436339
+10_option_sizing,"A | Key accounts (£20,000 and more)",1,pct_of_revenue,29.4
+10_option_sizing,"A | Key accounts (£20,000 and more)",1,sized_effect,243634
+10_option_sizing,"B | Mid-tier accounts (£1,000 to £4,999)",2,customers,1353
+10_option_sizing,"B | Mid-tier accounts (£1,000 to £4,999)",2,revenue_today,2891581
+10_option_sizing,"B | Mid-tier accounts (£1,000 to £4,999)",2,pct_of_revenue,34.9
+10_option_sizing,"B | Mid-tier accounts (£1,000 to £4,999)",2,sized_effect,648619
+10_option_sizing,C | One-order customers,3,customers,1493
+10_option_sizing,C | One-order customers,3,revenue_today,538728
+10_option_sizing,C | One-order customers,3,pct_of_revenue,6.5
+10_option_sizing,C | One-order customers,3,sized_effect,136213

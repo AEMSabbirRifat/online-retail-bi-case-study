@@ -1,0 +1,2 @@
+invoice_lines,orders,customer_accounts,products,countries,first_day,last_day,product_revenue_net,revenue_with_account,pct_revenue_without_account,cancelled_value,pct_of_sales_cancelled
+541909,22064,4372,4037,38,2010-12-01,2011-12-09,9792310,8286663,15.4,478724,4.7

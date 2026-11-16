@@ -1,0 +1,9 @@
+dimension,sort_order,item,units,customers,revenue,pct_of_revenue,pct_from_20k_accounts
+Markets,1,United Kingdom,1,3905,6826828,82.4,25.5
+Markets,2,Export markets with 50+ customers,2,181,382288,4.6,0.0
+Markets,3,Export markets with 10 to 49 customers,7,127,234169,2.8,0.0
+Markets,4,Export markets with under 10 customers,26,103,844871,10.2,82.4
+Products,1,Top 10% of products,403,,6047219,61.8,
+Products,2,Next 10% of products,404,,1694288,17.3,
+Products,3,Next 30% of products,1211,,1700749,17.4,
+Products,4,Bottom half of products,2019,,350055,3.6,

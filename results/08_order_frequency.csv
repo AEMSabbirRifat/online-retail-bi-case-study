@@ -1,0 +1,6 @@
+sort_order,order_frequency,customers,pct_of_customers,revenue,pct_of_revenue
+1,1 order,1493,34.6,538728,6.5
+2,2 to 3 orders,1331,30.8,1138443,13.7
+3,4 to 9 orders,1110,25.7,2265105,27.3
+4,10 to 24 orders,315,7.3,1995142,24.1
+5,25 orders and more,71,1.6,2353405,28.4
