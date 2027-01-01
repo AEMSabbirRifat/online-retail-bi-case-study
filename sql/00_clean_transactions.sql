@@ -4,7 +4,7 @@
 CREATE OR REPLACE TABLE lines AS
 SELECT
   InvoiceNo                                             AS invoice_no,
-  StockCode                                             AS stock_code,
+  upper(StockCode)                                      AS stock_code,      -- some codes appear in upper and lower case: one product
   CAST(Quantity AS INTEGER)                             AS quantity,
   CAST(UnitPrice AS DOUBLE)                             AS unit_price,
   CAST(round(CAST(Quantity AS INTEGER) * CAST(UnitPrice AS DOUBLE), 2) AS DECIMAL(18,2)) AS amount,  -- pounds, to the penny, so sums are exact; negative on cancellations
