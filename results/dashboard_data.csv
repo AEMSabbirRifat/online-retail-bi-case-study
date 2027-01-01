@@ -1,42 +1,42 @@
 view,row,row_order,measure,value
 02_monthly_revenue,Dec 2010,1,revenue,760258
-02_monthly_revenue,Dec 2010,1,orders,1692
+02_monthly_revenue,Dec 2010,1,orders,1550
 02_monthly_revenue,Dec 2010,1,active_customers,947
 02_monthly_revenue,Jan 2011,2,revenue,580389
-02_monthly_revenue,Jan 2011,2,orders,1206
+02_monthly_revenue,Jan 2011,2,orders,1081
 02_monthly_revenue,Jan 2011,2,active_customers,780
 02_monthly_revenue,Feb 2011,3,revenue,500494
-02_monthly_revenue,Feb 2011,3,orders,1169
+02_monthly_revenue,Feb 2011,3,orders,1093
 02_monthly_revenue,Feb 2011,3,active_customers,791
 02_monthly_revenue,Mar 2011,4,revenue,680457
-02_monthly_revenue,Mar 2011,4,orders,1651
+02_monthly_revenue,Mar 2011,4,orders,1440
 02_monthly_revenue,Mar 2011,4,active_customers,1017
 02_monthly_revenue,Apr 2011,5,revenue,482878
-02_monthly_revenue,Apr 2011,5,orders,1493
+02_monthly_revenue,Apr 2011,5,orders,1235
 02_monthly_revenue,Apr 2011,5,active_customers,896
 02_monthly_revenue,May 2011,6,revenue,732206
-02_monthly_revenue,May 2011,6,orders,1836
+02_monthly_revenue,May 2011,6,orders,1668
 02_monthly_revenue,May 2011,6,active_customers,1076
 02_monthly_revenue,Jun 2011,7,revenue,724991
-02_monthly_revenue,Jun 2011,7,orders,1675
+02_monthly_revenue,Jun 2011,7,orders,1525
 02_monthly_revenue,Jun 2011,7,active_customers,1049
 02_monthly_revenue,Jul 2011,8,revenue,677881
-02_monthly_revenue,Jul 2011,8,orders,1626
+02_monthly_revenue,Jul 2011,8,orders,1452
 02_monthly_revenue,Jul 2011,8,active_customers,982
 02_monthly_revenue,Aug 2011,9,revenue,702564
-02_monthly_revenue,Aug 2011,9,orders,1434
+02_monthly_revenue,Aug 2011,9,orders,1339
 02_monthly_revenue,Aug 2011,9,active_customers,977
 02_monthly_revenue,Sep 2011,10,revenue,1013424
-02_monthly_revenue,Sep 2011,10,orders,1973
+02_monthly_revenue,Sep 2011,10,orders,1818
 02_monthly_revenue,Sep 2011,10,active_customers,1295
 02_monthly_revenue,Oct 2011,11,revenue,1062674
-02_monthly_revenue,Oct 2011,11,orders,2240
+02_monthly_revenue,Oct 2011,11,orders,2005
 02_monthly_revenue,Oct 2011,11,active_customers,1422
 02_monthly_revenue,Nov 2011,12,revenue,1432732
-02_monthly_revenue,Nov 2011,12,orders,3001
+02_monthly_revenue,Nov 2011,12,orders,2751
 02_monthly_revenue,Nov 2011,12,active_customers,1706
 02_monthly_revenue,Dec 2011,13,revenue,441363
-02_monthly_revenue,Dec 2011,13,orders,866
+02_monthly_revenue,Dec 2011,13,orders,816
 02_monthly_revenue,Dec 2011,13,active_customers,684
 03_revenue_concentration,1,1,customers,43
 03_revenue_concentration,1,1,revenue,2493359
@@ -584,18 +584,18 @@ view,row,row_order,measure,value
 09_breadth,Markets | Export markets with under 10 customers,4,revenue,844871
 09_breadth,Markets | Export markets with under 10 customers,4,pct_of_revenue,10.2
 09_breadth,Markets | Export markets with under 10 customers,4,pct_from_20k_accounts,82.4
-09_breadth,Products | Top 10% of products,5,units,403
-09_breadth,Products | Top 10% of products,5,revenue,6047219
-09_breadth,Products | Top 10% of products,5,pct_of_revenue,61.8
-09_breadth,Products | Next 10% of products,6,units,404
-09_breadth,Products | Next 10% of products,6,revenue,1694288
-09_breadth,Products | Next 10% of products,6,pct_of_revenue,17.3
-09_breadth,Products | Next 30% of products,7,units,1211
-09_breadth,Products | Next 30% of products,7,revenue,1700749
-09_breadth,Products | Next 30% of products,7,pct_of_revenue,17.4
-09_breadth,Products | Bottom half of products,8,units,2019
-09_breadth,Products | Bottom half of products,8,revenue,350055
-09_breadth,Products | Bottom half of products,8,pct_of_revenue,3.6
+09_breadth,Products | Top 10% of products,5,units,392
+09_breadth,Products | Top 10% of products,5,revenue,5999333
+09_breadth,Products | Top 10% of products,5,pct_of_revenue,61.3
+09_breadth,Products | Next 10% of products,6,units,393
+09_breadth,Products | Next 10% of products,6,revenue,1702892
+09_breadth,Products | Next 10% of products,6,pct_of_revenue,17.4
+09_breadth,Products | Next 30% of products,7,units,1178
+09_breadth,Products | Next 30% of products,7,revenue,1721932
+09_breadth,Products | Next 30% of products,7,pct_of_revenue,17.6
+09_breadth,Products | Bottom half of products,8,units,1963
+09_breadth,Products | Bottom half of products,8,revenue,368152
+09_breadth,Products | Bottom half of products,8,pct_of_revenue,3.8
 10_option_sizing,"A | Key accounts (£20,000 and more)",1,customers,40
 10_option_sizing,"A | Key accounts (£20,000 and more)",1,revenue_today,2436339
 10_option_sizing,"A | Key accounts (£20,000 and more)",1,pct_of_revenue,29.4

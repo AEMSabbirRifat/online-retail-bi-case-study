@@ -4,9 +4,9 @@
 export const q01 = [
   {
     "invoice_lines": 541909,
-    "orders": 22064,
+    "orders": 19960,
     "customer_accounts": 4372,
-    "products": 4037,
+    "products": 3926,
     "countries": 38,
     "first_day": "2010-12-01",
     "last_day": "2011-12-09",
@@ -14,7 +14,8 @@ export const q01 = [
     "revenue_with_account": 8286663,
     "pct_revenue_without_account": 15.4,
     "cancelled_value": 478724,
-    "pct_of_sales_cancelled": 4.7
+    "pct_of_sales_cancelled": 4.7,
+    "exact_duplicate_rows": 5268
   }
 ] as const;
 
@@ -23,7 +24,7 @@ export const q02 = [
     "month": "2010-12",
     "month_label": "Dec 2010",
     "revenue": 760258,
-    "orders": 1692,
+    "orders": 1550,
     "active_customers": 947,
     "partial_month": "False"
   },
@@ -31,7 +32,7 @@ export const q02 = [
     "month": "2011-01",
     "month_label": "Jan 2011",
     "revenue": 580389,
-    "orders": 1206,
+    "orders": 1081,
     "active_customers": 780,
     "partial_month": "False"
   },
@@ -39,7 +40,7 @@ export const q02 = [
     "month": "2011-02",
     "month_label": "Feb 2011",
     "revenue": 500494,
-    "orders": 1169,
+    "orders": 1093,
     "active_customers": 791,
     "partial_month": "False"
   },
@@ -47,7 +48,7 @@ export const q02 = [
     "month": "2011-03",
     "month_label": "Mar 2011",
     "revenue": 680457,
-    "orders": 1651,
+    "orders": 1440,
     "active_customers": 1017,
     "partial_month": "False"
   },
@@ -55,7 +56,7 @@ export const q02 = [
     "month": "2011-04",
     "month_label": "Apr 2011",
     "revenue": 482878,
-    "orders": 1493,
+    "orders": 1235,
     "active_customers": 896,
     "partial_month": "False"
   },
@@ -63,7 +64,7 @@ export const q02 = [
     "month": "2011-05",
     "month_label": "May 2011",
     "revenue": 732206,
-    "orders": 1836,
+    "orders": 1668,
     "active_customers": 1076,
     "partial_month": "False"
   },
@@ -71,7 +72,7 @@ export const q02 = [
     "month": "2011-06",
     "month_label": "Jun 2011",
     "revenue": 724991,
-    "orders": 1675,
+    "orders": 1525,
     "active_customers": 1049,
     "partial_month": "False"
   },
@@ -79,7 +80,7 @@ export const q02 = [
     "month": "2011-07",
     "month_label": "Jul 2011",
     "revenue": 677881,
-    "orders": 1626,
+    "orders": 1452,
     "active_customers": 982,
     "partial_month": "False"
   },
@@ -87,7 +88,7 @@ export const q02 = [
     "month": "2011-08",
     "month_label": "Aug 2011",
     "revenue": 702564,
-    "orders": 1434,
+    "orders": 1339,
     "active_customers": 977,
     "partial_month": "False"
   },
@@ -95,7 +96,7 @@ export const q02 = [
     "month": "2011-09",
     "month_label": "Sep 2011",
     "revenue": 1013424,
-    "orders": 1973,
+    "orders": 1818,
     "active_customers": 1295,
     "partial_month": "False"
   },
@@ -103,7 +104,7 @@ export const q02 = [
     "month": "2011-10",
     "month_label": "Oct 2011",
     "revenue": 1062674,
-    "orders": 2240,
+    "orders": 2005,
     "active_customers": 1422,
     "partial_month": "False"
   },
@@ -111,7 +112,7 @@ export const q02 = [
     "month": "2011-11",
     "month_label": "Nov 2011",
     "revenue": 1432732,
-    "orders": 3001,
+    "orders": 2751,
     "active_customers": 1706,
     "partial_month": "False"
   },
@@ -119,7 +120,7 @@ export const q02 = [
     "month": "2011-12",
     "month_label": "Dec 2011",
     "revenue": 441363,
-    "orders": 866,
+    "orders": 816,
     "active_customers": 684,
     "partial_month": "True"
   }
@@ -1251,40 +1252,40 @@ export const q09 = [
     "dimension": "Products",
     "sort_order": 1,
     "item": "Top 10% of products",
-    "units": 403,
+    "units": 392,
     "customers": null,
-    "revenue": 6047219,
-    "pct_of_revenue": 61.8,
+    "revenue": 5999333,
+    "pct_of_revenue": 61.3,
     "pct_from_20k_accounts": null
   },
   {
     "dimension": "Products",
     "sort_order": 2,
     "item": "Next 10% of products",
-    "units": 404,
+    "units": 393,
     "customers": null,
-    "revenue": 1694288,
-    "pct_of_revenue": 17.3,
+    "revenue": 1702892,
+    "pct_of_revenue": 17.4,
     "pct_from_20k_accounts": null
   },
   {
     "dimension": "Products",
     "sort_order": 3,
     "item": "Next 30% of products",
-    "units": 1211,
+    "units": 1178,
     "customers": null,
-    "revenue": 1700749,
-    "pct_of_revenue": 17.4,
+    "revenue": 1721932,
+    "pct_of_revenue": 17.6,
     "pct_from_20k_accounts": null
   },
   {
     "dimension": "Products",
     "sort_order": 4,
     "item": "Bottom half of products",
-    "units": 2019,
+    "units": 1963,
     "customers": null,
-    "revenue": 350055,
-    "pct_of_revenue": 3.6,
+    "revenue": 368152,
+    "pct_of_revenue": 3.8,
     "pct_from_20k_accounts": null
   }
 ] as const;
@@ -1325,12 +1326,17 @@ export const q11 = [
     "revenue_with_account": 8290824,
     "key_accounts": 40,
     "pct_revenue_key_accounts": 29.4,
+    "pct_all_revenue_key_accounts": 24.9,
+    "pct_november_revenue_key_accounts": 25.7,
+    "pct_november_all_revenue_key_accounts": 20,
+    "pct_revenue_key_accounts_no_duplicates": 29.5,
     "pct_revenue_top_10_accounts": 16.5,
     "pct_revenue_smaller_half": 8.1,
     "one_order_customers": 1493,
     "pct_one_order_customers": 34.6,
     "pct_revenue_one_order_customers": 6.5,
     "export_markets": 35,
+    "shipping_markets": 36,
     "pct_revenue_export": 17.6
   }
 ] as const;
